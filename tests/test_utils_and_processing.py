@@ -58,7 +58,21 @@ def test_delete_raw_document_prevents_path_traversal(tmp_path: Path):
     assert not doc.exists()
 
 
-def test_load_real_pdf_from_workspace():
-    docs = load_documents_from_dir("data/raw_documents")
-    assert len(docs) >= 1
-    assert all(d["text"] and d["source"] for d in docs)
+def test_load_documents_from_dir_handles_temp_and_workspace(tmp_path: Path):
+    sample_dir = tmp_path / "docs"
+    sample_dir.mkdir()
+    (sample_dir / "policy.md").write_text("# Policy\n\nAll offers follow the one-offer rule.", encoding="utf-8")
+    (sample_dir / "notes.txt").write_text("CPAC coordinates batch career progression.", encoding="utf-8")
+    (sample_dir / ".gitkeep").write_text("", encoding="utf-8")
+
+    loaded = load_documents_from_dir(str(sample_dir))
+    assert len(loaded) == 2
+    assert {d["source"] for d in loaded} == {"notes.txt", "policy.md"}
+    assert all(d["text"] for d in loaded)
+
+    # On local checkouts with uploaded PDFs, verify those parse cleanly too
+    raw_items = list_raw_documents("data/raw_documents")
+    if raw_items:
+        docs = load_documents_from_dir("data/raw_documents")
+        assert len(docs) >= 1
+        assert all(d["text"] and d["source"] for d in docs)
