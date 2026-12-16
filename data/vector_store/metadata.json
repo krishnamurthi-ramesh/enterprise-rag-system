@@ -1,137 +1,1014 @@
 [
   {
-    "text": "Job\n \nDescription:\n \nJunior\n \nData\n \nScientist\n \n–\n \nAI\n \nAbout\n \nthe\n \nRole\n \nWe\n \nare\n \nlooking\n \nfor\n \na\n \nJunior\n \nData\n \nScientist\n \nto\n \njoin\n \nour\n \nAI/ML\n \nteam\n \nand\n \ncontribute\n \nto\n \nProof-of-Concept\n \n(POC)\n \nprojects\n \nthat\n \nexplore\n \nhow\n \nemerging\n \nAI\n \ntechnologies\n \ncan\n \nbe\n \nap",
+    "text": "Career Guidance and\nSupport Charter\nPost Graduate Programme in Management for Centrally Funded\nTechnical Institutions / INIs (PGPMCI)\nIndian Institute of Management Visakhapatnam |Gambheeram, Visakhapatnam",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
       "page": 1,
       "chunk_id": 0,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 205,
+      "word_count": 25
     }
   },
   {
-    "text": " \ntechnologies\n \ncan\n \nbe\n \napplied\n \nto\n \nreal-world\n \nenterprise\n \nproblems.\n \nYou\n \nwill\n \nwork\n \nclosely\n \nwith\n \nsenior\n \nData\n \nScientists,\n \nMLEs,\n \nand\n \nAI\n \nArchitects\n \nto\n \nbuild\n \nand\n \nvalidate\n \nprototypes\n \nin\n \nareas\n \nsuch\n \nas\n \nRAG\n \n(Retrieval-Augmented\n \nGeneration)\n,\n \nsemanti",
+    "text": "Contents 1 Purpose of this Charter . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 2 Institutional Context . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 3 Preamble & Institutional Commitment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 4 Governance Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 1,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 599,
+      "word_count": 257
+    }
+  },
+  {
+    "text": ". . . . . . . . . . . . . . 3 4 Governance Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 4.1. Career Guidance and Support Agency (CGSA) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 4.2. Career Progression Assistance Committee (CPAC) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 4.3. CPAC Succession & Continuity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
       "chunk_id": 1,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 599,
+      "word_count": 243
     }
   },
   {
-    "text": "nted\n \nGeneration)\n,\n \nsemantic\n \nsearch\n,\n \nprompt\n \nengineering\n,\n \ndocument\n \nclustering\n,\n \nand\n \nLLM-based\n \nautomation\n.\n \nThis\n \nis\n \na\n \nhands-on\n \nlearning\n \nrole\n \n—\n \nideal\n \nfor\n \nsomeone\n \npassionate\n \nabout\n \nbuilding,\n \nexperimenting,\n \nand\n \nrapidly\n \nturning\n \nideas\n \ninto\n \nworking",
+    "text": "4.3. CPAC Succession & Continuity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 5 Career Support Framework . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 a) Career Readiness Lab — Module 1 (DBM) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 b) Advanced Career Readiness Lab — Module 2 (MBA) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 1,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
       "chunk_id": 2,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 597,
+      "word_count": 249
     }
   },
   {
-    "text": "rning\n \nideas\n \ninto\n \nworking\n \nprototypes.\n \n \nKey\n \nResponsibilities\n \n●\n \nPOC\n \nDevelopment\n \n \n○\n \nAssist\n \nin\n \nbuilding\n \nexperimental\n \nmodels,\n \nscripts,\n \nand\n \npipelines\n \nfor\n \nAI/ML\n \nPOCs.\n \n \n○\n \nExplore\n \nnew\n \nideas\n \nusing\n \nembeddings,\n \ntransformers,\n \nvector\n \ndatabases,\n \nand\n ",
+    "text": "Career Readiness Lab — Module 2 (MBA) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 c) Hiring Opportunity/Processes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 d) 6 e) Interview Readiness . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 f) LinkedIn Visibility . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 1,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
       "chunk_id": 3,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 600,
+      "word_count": 258
     }
   },
   {
-    "text": "\n \nvector\n \ndatabases,\n \nand\n \nre-ranking\n \nmodels.\n \n \n○\n \nEvaluate\n \nmodels\n \nfor\n \naccuracy,\n \nrecall,\n \nand\n \nefficiency\n \non\n \nsample\n \ndatasets.\n \n \n●\n \nData\n \nExploration\n \n&\n \nPreprocessing\n \n \n○\n \nClean,\n \nanalyze,\n \nand\n \nprepare\n \ndatasets\n \nfor\n \nmodel\n \ntraining\n \nand\n \nevaluation.\n \n \n",
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 g) Monitoring & Reporting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 6 Eligibility Criteria . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 7 Participation and Consent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 1,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
       "chunk_id": 4,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 600,
+      "word_count": 273
     }
   },
   {
-    "text": "ining\n \nand\n \nevaluation.\n \n \n○\n \nWork\n \nwith\n \nboth\n \nstructured\n \nand\n \nunstructured\n \ndata\n \n(text,\n \ndocuments,\n \nlogs,\n \netc.).\n \n \n●\n \nExperimentation\n \n&\n \nBenchmarking\n \n \n○\n \nConduct\n \nsmall\n \nexperiments\n \nusing\n \npre-trained\n \nLLMs\n \n(OpenAI,\n \nHugging\n \nFace,\n \nlocal\n \nmodels).\n \n ",
+    "text": ". . . . . . . . . . . . . 7 7 Participation and Consent . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 8 Code of Conduct . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 a) Student Responsibilities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 b) Prohibited Activities . . . . . . . . . . . . .",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 1,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
       "chunk_id": 5,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 600,
+      "word_count": 265
     }
   },
   {
-    "text": "○\n \nMeasure\n \nand\n \nreport\n \nimprovements\n \nacross\n \nbenchmarks\n \n(Recall@K,\n \nNDCG,\n \nprecision,\n \nlatency).\n \n \n●\n \nCollaboration\n \n&\n \nDocumentation\n \n \n○\n \nCollaborate\n \nwith\n \nengineers\n \nand\n \nbusiness\n \nanalysts\n \nto\n \ntranslate\n \nideas\n \ninto\n \nworking\n \ndemos.\n \n \n○\n \nDocument\n \nexperiment\n",
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 b) Prohibited Activities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 c) Career Conduct & Participation Guidelines . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 d) Off-Campus Opportunities . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 e) Resume Discipline . . . . . . . . . .",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
       "page": 2,
+      "chunk_id": 6,
+      "type": "pdf",
+      "char_count": 599,
+      "word_count": 255
+    }
+  },
+  {
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 e) Resume Discipline . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 9 Professional Appearance and Dress Code . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 10 Hiring Process Workflow . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 11",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
+      "chunk_id": 7,
+      "type": "pdf",
+      "char_count": 579,
+      "word_count": 256
+    }
+  },
+  {
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 11 a) One Offer at a Time — Dream Role Policy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 b) Offer Letter Transparency & Confidentiality . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 c) CTC Range Acknowledgement . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
+      "chunk_id": 8,
+      "type": "pdf",
+      "char_count": 571,
+      "word_count": 244
+    }
+  },
+  {
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 d) Compensation Disclosure and Basis of Comparison . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12 e) Student Compensation Declaration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12 13 13 Roles & Responsibilities at a Glance . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 14 Grievance Redressal . . . .",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
+      "chunk_id": 9,
+      "type": "pdf",
+      "char_count": 600,
+      "word_count": 244
+    }
+  },
+  {
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 14 Grievance Redressal . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 15 Disclaimer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 16 Declaration by CPAC Representatives . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
+      "chunk_id": 10,
+      "type": "pdf",
+      "char_count": 600,
+      "word_count": 271
+    }
+  },
+  {
+    "text": "Representatives . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15 2Career Progression Portal & JD Matching . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Career Progression Ethics & Fairness Norms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Contingency — Students Without Career Progression . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .11 13",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 2,
+      "chunk_id": 11,
+      "type": "pdf",
+      "char_count": 541,
+      "word_count": 213
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam 1.Purpose of this Charter This Charter outlines the framework, responsibilities, and standard operating procedures governing career guidance for all students of the PGPMCI programme at IIM Visakhapat- nam. It covers participants those who are in Module 2 to earn the IIMV MBA. The Charter defines the roles and responsibilities of all stakeholders, ensures transparency in processes, and upholds the integrity and fairness of the students’ career progression journey. 2.Institutional Context",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 3,
       "chunk_id": 0,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 545,
+      "word_count": 77
     }
   },
   {
-    "text": " \n \n○\n \nDocument\n \nexperiment\n \nsetups,\n \nresults,\n \nand\n \nlearnings\n \nclearly\n \nfor\n \ninternal\n \nsharing.\n \n \n \nRequirements\n \n●\n \nEducation\n:\n \nBachelor’s\n \nor\n \nMaster’s\n \nin\n \nComputer\n \nScience,\n \nData\n \nScience,\n \nAI/ML,\n \nor\n \nrelated\n \nfields.\n \n \n●\n \nTechnical\n \nSkills\n:\n \n \n○\n \nGood\n \nunde",
+    "text": "processes, and upholds the integrity and fairness of the students’ career progression journey. 2.Institutional Context Indian Institute of Management Visakhapatnam (IIMV), established under the IIM Act 2017 and mentored by IIM Bangalore, is among India’s fastest-growing management institutions. Located at its state-of-the-art permanent campus at Gambheeram, Visakhapatnam, IIMV delivers world- class academic standards, an industry-aligned curriculum, and a strong emphasis on leadership, innovation, and ethics.",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 2,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 3,
       "chunk_id": 1,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 514,
+      "word_count": 65
     }
   },
   {
-    "text": " \nSkills\n:\n \n \n○\n \nGood\n \nunderstanding\n \nof\n \nPython,\n \nPandas,\n \nNumPy,\n \nand\n \nScikit-learn.\n \n \n○\n \nBasic\n \nknowledge\n \nof\n \nNLP\n \nand\n \ndeep\n \nlearning\n \nconcepts.\n \n \n○\n \nFamiliarity\n \nwith\n \nHugging\n \nFace,\n \nLangChain,\n \nor\n \nvector\n \ndatabases\n \n(Pinecone,\n \nFAISS,\n \nChroma)\n \nis\n \na\n \nplus",
+    "text": "class academic standards, an industry-aligned curriculum, and a strong emphasis on leadership, innovation, and ethics. The PGPMCI programme is a pioneering B.Tech–MBA pathway specifically designed for stu- dents and alumni of Centrally Funded Technical Institutions (CFTIs) and Institutions of National Importance (NITs, IIITs), enabling them to combine technical expertise with IIM-quality manage- ment education in the spirit of NEP 2020. The programme offers a Diploma in Business Manage- ment (DBM) upon completing Module 1 and an MBA degree upon completing Module 2, both awarded by IIMV.",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 2,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 3,
       "chunk_id": 2,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 593,
+      "word_count": 86
     }
   },
   {
-    "text": "ISS,\n \nChroma)\n \nis\n \na\n \nplus.\n \n \n○\n \nComfortable\n \nusing\n \nJupyter/Colab\n \nfor\n \nexperiments.\n \n \n●\n \nMindset\n:\n \n \n○\n \nCurious,\n \nexperimental,\n \nand\n \nself-driven.\n \n \n○\n \nEnjoys\n \nreading\n \npapers,\n \ntesting\n \nnew\n \nmodels,\n \nand\n \nfinding\n \npractical\n \nways\n \nto\n \napply\n \nthem.\n \n \n○\n \nStrong",
+    "text": "Business Manage- ment (DBM) upon completing Module 1 and an MBA degree upon completing Module 2, both awarded by IIMV. As per the Director’s vision, “PGPMCI equips students with better capacities and competencies, thus widening their choice of and improving the attractiveness of career options.” The Chairper- son reinforces that this programme offers “an early advantage for a techno-managerial career” directly addressing the growing industry demand for professionals who blend technical and managerial capabilities. 3.Preamble & Institutional Commitment",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 2,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 3,
       "chunk_id": 3,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 557,
+      "word_count": 78
     }
   },
   {
-    "text": " \napply\n \nthem.\n \n \n○\n \nStrong\n \nproblem-solving\n \nattitude\n \n—\n \nnot\n \nafraid\n \nto\n \ndebug\n \nor\n \ntry\n \nmultiple\n \napproaches.\n \n \n \nNice-to-Have\n \n(Bonus\n \nPoints)\n ",
+    "text": "industry demand for professionals who blend technical and managerial capabilities. 3.Preamble & Institutional Commitment IIMV is committed to enhancing the employability of all PGPMCI graduates. To fulfil this com- mitment, the Institute engages at its own cost an external professional body known as the Career Guidance and Support Agency (CGSA). Towards implementing this initiative, students of DBM and MBA will elect a committee from among themselves (called as Career Progression Assis- tance Committee — CPAC-DBM or CPAC-MBA). The nature and extent of this engagement is",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 2,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 3,
       "chunk_id": 4,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 576,
+      "word_count": 85
     }
   },
   {
-    "text": "●\n \nExposure\n \nto\n \nLLMs\n,\n \nRAG\n \npipelines\n,\n \nsemantic\n \nsearch\n,\n \nor\n \nembedding\n \nmodels\n.\n \n \n●\n \nExperience\n \nwith\n \nGit,\n \nStreamlit,\n \nor\n \nsimple\n \nAPI\n \nintegration\n \nfor\n \nPOC\n \ndemos.\n \n \n●\n \nBasic\n \nunderstanding\n \nof\n \nevaluation\n \nmetrics\n \n(precision,\n \nrecall,\n \nMRR,\n \netc.).\n \n \n",
+    "text": "as Career Progression Assis- tance Committee — CPAC-DBM or CPAC-MBA). The nature and extent of this engagement is informed by the Institute’s prior experience in such matters. 3It is expressly stated that the roles of IIMV, CPAC, and CGSA are limited to guiding, facili- tating, and enhancing the capacities of students. No guarantee of career progression of any kind is extended by any of these bodies.",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
       "page": 3,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 403,
+      "word_count": 66
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam 4.Governance Structure 4.1. Career Guidance and Support Agency (CGSA) IIMV appoints a qualified external CGSA whose engagement spans both modules of the pro- gramme and will have the following responsibilities: 1.Delivering Career Readiness Lab exclusively for Module 1 students 2.Delivering the Advanced Career Readiness Lab and facilitating hiring opportunities exclu- sively for Module 2 students 3.Facilitating corporate outreach and employer engagement. 4.Coordinating hiring processes and recruitment activities",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 4,
       "chunk_id": 0,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 571,
+      "word_count": 74
     }
   },
   {
-    "text": " \nrecall,\n \nMRR,\n \netc.).\n \n \n●\n \nParticipation\n \nin\n \nhackathons,\n \nKaggle\n \ncompetitions,\n \nor\n \npersonal\n \nML\n \nprojects.\n \n \n \nWhat\n \nWe\n \nOffer\n \n●\n \nOpportunity\n \nto\n \nwork\n \ndirectly\n \nwith\n \ncutting-edge\n \nAI/LLM\n \ntech\n \nfrom\n \nday\n \none.\n \n \n●\n \nMentorship\n \nfrom\n \nexperienced\n \ndata\n \nsci",
+    "text": "3.Facilitating corporate outreach and employer engagement. 4.Coordinating hiring processes and recruitment activities 5.Maintaining the confidentiality of student and institutional data Note: All the above process parameters will be as per the work order issued by the Institute. 4.2. Career Progression Assistance Committee (CPAC) Students of the graduating cohort will elect a representative body called the Career Progression Assistance Committee (CPAC-MBA & CPAC-DBM). The names of the founding committee mem-",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 3,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 4,
       "chunk_id": 1,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 513,
+      "word_count": 69
     }
   },
   {
-    "text": "rom\n \nexperienced\n \ndata\n \nscientists\n \nand\n \nAI\n \narchitects.\n \n \n●\n \nExposure\n \nto\n \nreal-world\n \nenterprise\n \nproblems\n \nacross\n \nmultiple\n \ndomains.\n \n \n●\n \nFast-paced\n \ngrowth\n \npath\n \ntoward\n \nApplied\n \nML\n \nEngineer\n \nor\n \nResearch\n \nData\n \nScientist\n \nroles.\n \n \n●\n \nA\n \nlearning-first\n \ncult",
+    "text": "body called the Career Progression Assistance Committee (CPAC-MBA & CPAC-DBM). The names of the founding committee mem- bers will be oﬀicially shared with the programme oﬀice by the batch representatives after con- sultation with the batch: • Membership shall not exceed 10% of the respective class strength. • CP AC shall designate from among its members a Primary Point of Contact (PPoC) and a\nSecondary Point of Contact (SPoC). • The PPoC and SPoC are the sole authorised channels for coordination between the batch and the CGSA. CPAC Responsibilities",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 3,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 4,
       "chunk_id": 2,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 554,
+      "word_count": 89
     }
   },
   {
-    "text": "\n●\n \nA\n \nlearning-first\n \nculture\n \nwhere\n \ncuriosity\n \nis\n \nvalued\n \nmore\n \nthan\n \nperfection.\n \n ",
+    "text": "PPoC and SPoC are the sole authorised channels for coordination between the batch and the CGSA. CPAC Responsibilities 1.Serve as the single oﬀicial point of contact between the batch and the Career Guidance & Support Agency (CGSA), routing all communications through the designated PPoC/SPoC. 2.Assist the CGSA with timely dates for sessions conducted in the Career Readiness Lab and the Advanced Career Readiness Lab. 3.Collect and submit student documentation, consent forms, and profiles as required by the CGSA for opportunity circulation.",
     "metadata": {
-      "source": "Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf",
-      "page": 3,
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 4,
       "chunk_id": 3,
-      "type": "pdf"
+      "type": "pdf",
+      "char_count": 543,
+      "word_count": 81
+    }
+  },
+  {
+    "text": "and submit student documentation, consent forms, and profiles as required by the CGSA for opportunity circulation. 4.Facilitate batch compliance with Charter guidelines, including communication of process updates and deadlines. 5.Ensure students do not contact mentors, recruiters, or employers independently; all such communication must be routed exclusively through the CGSA. 6.Promptly disclose any student acceptances of off-campus or independent opportunities to enable fair process planning. 7.Coordinate logistics for Institute-mandated sessions and employer interactions, with no au-",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 4,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 591,
+      "word_count": 75
+    }
+  },
+  {
+    "text": "fair process planning. 7.Coordinate logistics for Institute-mandated sessions and employer interactions, with no au- thority to independently initiate employer outreach or negotiations. • CP AC is responsible for vetting Job Descriptions received from the CGSA before they are\n4",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 4,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 278,
+      "word_count": 39
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam\nreleased to the batch.\n4.3. CPAC Succession & Continuity • The outgoing CPAC shall select the incoming batch’s CPAC from among willing volunteers\nof the new batch. • Priority shall be given to students who actively volunteer to serve on CPAC. • If volunteers exceed the required committee strength, the outgoing CPAC shall conduct a fair,\ndocumented poll among the batch to determine final membership.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 5,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 455,
+      "word_count": 72
+    }
+  },
+  {
+    "text": "strength, the outgoing CPAC shall conduct a fair, documented poll among the batch to determine final membership. • All proceedings of the selection process shall be formally recorded and archived by the out-\ngoing CPAC.\n5.Career Support Framework\na)Career Readiness Lab — Module 1 (DBM)\nDuring the first year of the programme (Module 1), the CGSA shall conduct Career Readiness\nLabs interactive, applied sessions equipping students with the professional competencies needed\nto enter the job market confidently. Coverage areas may include:",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 5,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 538,
+      "word_count": 81
+    }
+  },
+  {
+    "text": "students with the professional competencies needed to enter the job market confidently. Coverage areas may include: • Self-assessment: identifying technical strengths, transferable skills, and career aspirations. • Resume, LinkedIn, and professional profile development tailored to techno-managerial roles. • Interview preparation: mock interviews, case discussions, group exercises, and aptitude readi-\nness. • Industry awareness, sector mapping, and corporate etiquette. • Networking strategies, personal branding, and communication effectiveness. b)Advanced Career Readiness Lab — Module 2 (MBA)",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 5,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 598,
+      "word_count": 74
+    }
+  },
+  {
+    "text": "strategies, personal branding, and communication effectiveness. b)Advanced Career Readiness Lab — Module 2 (MBA) In Module 2, the CGSA delivers a structured 3-credit course as part of the formal curriculum. This course covers advanced career strategy, sector-specific industry insights, compensation ne- gotiation, personal leadership branding, and career transition management ensuring graduates are comprehensively prepared for senior techno-managerial roles. In the second year of the pro- gramme, 50% of the grade for this course shall be based on LinkedIn content and 50% on the domain test.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 5,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 596,
+      "word_count": 85
+    }
+  },
+  {
+    "text": "year of the pro- gramme, 50% of the grade for this course shall be based on LinkedIn content and 50% on the domain test. c)Hiring Opportunity/Processes As a part of this engagement, the CGSA will undertake a structured and proactive employer outreach to source and initiate 25 hiring processes*for the PGPMCI Module 2 cohorts. *for the 2025-27 (Batch 2) 5To preserve institutional memory and ensure uninterrupted career progression support, the following succession process shall apply: Career Readiness Labs form the foundational layer of the support framework, setting students",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 5,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 579,
+      "word_count": 88
+    }
+  },
+  {
+    "text": "process shall apply: Career Readiness Labs form the foundational layer of the support framework, setting students on a structured trajectory toward the comprehensive career progression facilitation in Module 2.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 5,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 210,
+      "word_count": 29
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam The following step-by-step process governs every JD from origination to application: 1.CGSA submits the JD to CPAC for vetting and quality review. 2. 3. 4.Students who apply through the portal irrevocably commit to participating in that com- pany’s selection process, and applying means accepting the JD, job title, CTC (as disclosed in the JD, subject to Section 11(c)) and location as published. Withdrawal post-application and renegotiation of location are not permitted, and the one-offer policy applies. Genuine",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 570,
+      "word_count": 84
+    }
+  },
+  {
+    "text": "Withdrawal post-application and renegotiation of location are not permitted, and the one-offer policy applies. Genuine exceptions shall be referred to CPAC. 5.Students who do not apply on the portal within the application window for a given JD shall not be permitted to participate in that company’s process for that JD at that point in time. 6. 6 •",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 349,
+      "word_count": 58
+    }
+  },
+  {
+    "text": "for a given JD shall not be permitted to participate in that company’s process for that JD at that point in time. 6. 6 • • The percentage increase shall be calculated on Fixed CTC only, as: [(offered Fixed CTC −\ncurrent Fixed CTC) ÷current Fixed CTC] ×100. Variable pay, joining or sign-on bonus,\nretention bonus, equity-linked awards, reimbursements and non-cash benefits shall not\nbe included in this calculation. • • If 4 out of the 5 rejected roles are from metro cities, the student will get 2 additional\nrejections (making the total limit 7). •",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 550,
+      "word_count": 96
+    }
+  },
+  {
+    "text": "the 5 rejected roles are from metro cities, the student will get 2 additional rejections (making the total limit 7). • •\n7.Each new JD that arrives from the CGSA independently restarts the above process from Step\n1.\nd) • • CP AC shall maintain one record of decisions, reasons and outcomes for every role, and a named student helpline shall be notified to the batch.CPAC reviews each JD for relevance, role suitability, and alignment with batch profiles; the PPoC conveys approved JDs back to the CGSA. CPAC shall mark each role on the career",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 542,
+      "word_count": 95
+    }
+  },
+  {
+    "text": "alignment with batch profiles; the PPoC conveys approved JDs back to the CGSA. CPAC shall mark each role on the career progression portal as “Qualify” or “Raise a question” within 4 to 5 hours of receiving it. CPAC releases each approved JD to the batch only on the career progression portal, and students apply through the portal within an application window of 48 hours. A student can reject a maximum of 5 job roles in the domains they have selected. When- ever a student rejects a role, they must provide a reason, recorded through the career pro- gression portal.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 568,
+      "word_count": 99
+    }
+  },
+  {
+    "text": "When- ever a student rejects a role, they must provide a reason, recorded through the career pro- gression portal. A job role shall not be counted in the rejection count where the Fixed CTC offered by the recruiting organisation (a) is below the student’s current Fixed CTC, or (b) does not meet the minimum acceptable increase of 30% over the student’s current Fixed CTC (applicable only to experienced students, not to freshers). “Fixed CTC” has the mean- ing given in Section 11(d). The compensation offered, and therefore any increase, is determined solely by the re-",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 571,
+      "word_count": 95
+    }
+  },
+  {
+    "text": "mean- ing given in Section 11(d). The compensation offered, and therefore any increase, is determined solely by the re- cruiting organisation; CPAC has no role in setting or influencing it. The minimum ac- ceptable increase of 30% is only an assessment threshold for the purpose of the rejection count. A student remains free to apply voluntarily for a role below that threshold; de- clining such a role shall not be counted towards the rejection limit. If a student rejects a role without providing a reason, they will be restricted from par-",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 6,
+      "type": "pdf",
+      "char_count": 543,
+      "word_count": 91
+    }
+  },
+  {
+    "text": "towards the rejection limit. If a student rejects a role without providing a reason, they will be restricted from par- ticipating in the next 3 company career progression processes. If the student repeats this mistake, they may be removed from the entire career pro- gression process. All roles shall be released only on the career progression portal.Career Progression Portal & JD Matching",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 6,
+      "chunk_id": 7,
+      "type": "pdf",
+      "char_count": 390,
+      "word_count": 62
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam • The CGSA shall prioritise roles with a higher conversion fit for the batch. • The CGSA shall issue an advisory note on every JD stating whether the emphasis is tech-\nnical or managerial and how students should prepare, and shall hold a role briefing before\ninterviews. • Roles shall not be tagged as technical or non-technical.\ne)Interview Readiness • Before the first company process, every student must complete 2 human mock interviews, 1\nAI mock interview and a domain test.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 7,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 533,
+      "word_count": 88
+    }
+  },
+  {
+    "text": "the first company process, every student must complete 2 human mock interviews, 1 AI mock interview and a domain test. • For every shortlist, a JD-specific AI mock shall be provided, and an expert mock from the\nthird round onwards, at the cost of the CGSA. • A two-day bootcamp shall be conducted in November.\nf)LinkedIn Visibility • Students shall maintain their LinkedIn profiles in accordance with the profile guidelines is-\nsued by the CGSA.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 7,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 445,
+      "word_count": 75
+    }
+  },
+  {
+    "text": "• Students shall maintain their LinkedIn profiles in accordance with the profile guidelines is- sued by the CGSA. • A monthly LinkedIn Visibility Award , carrying a voucher worth ₹5,000– ₹10,000, shall be\nawarded to students demonstrating exceptional LinkedIn visibility and engagement. • Evaluation shall be based exclusively on students’ LinkedIn activities, including: • Number of posts published and Number of domain-specific articles published. • Active participation and meaningful engagement in LinkedIn communities relevant to\ntheir respective domains.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 7,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 560,
+      "word_count": 78
+    }
+  },
+  {
+    "text": "• Active participation and meaningful engagement in LinkedIn communities relevant to their respective domains. • Consistency and quality of contributions to domain-related discussions and professional\ncommunities. • Students are encouraged to build a consistent professional presence and actively contribute\nto their respective domain communities on LinkedIn.\ng)Monitoring & Reporting • The CGSA shall provide stage-wise reporting for every hiring process, with issues flagged\nwhile the process is live. • Screen rejects from Batch 1 shall be analysed and the findings applied to Batch 2 processes.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 7,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 598,
+      "word_count": 85
+    }
+  },
+  {
+    "text": "the process is live. • Screen rejects from Batch 1 shall be analysed and the findings applied to Batch 2 processes. • Decisions on penalties under this Charter shall be taken by CPAC.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 7,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 183,
+      "word_count": 33
+    }
+  },
+  {
+    "text": "and the findings applied to Batch 2 processes. • Decisions on penalties under this Charter shall be taken by CPAC. • Matters concerning a batch shall be discussed only with that batch.\n6.Eligibility Criteria\nFor Career Readiness Lab (Module 1): Open to all PGPMCI students enrolled in Module 1.\nFor Advanced Career Readiness Lab (Module 2): Open to all PGPMCI students enrolled in\nModule 2\nHiring Opportunities: Open to Module 2 students registering in for this process. The following\nstudents will not be eligible for this stage:\n7",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 7,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 532,
+      "word_count": 88
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam • The student has voluntarily opted out through written consent • The student is found in breach of professional conduct, confidentiality, or Charter guidelines • The student has accepted an offer through the supported process and is bound by the one-\noffer policy • The student is debarred due to poor conduct, repeated non-participation, or serious miscon-\nduct",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 8,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 417,
+      "word_count": 65
+    }
+  },
+  {
+    "text": "the one- offer policy • The student is debarred due to poor conduct, repeated non-participation, or serious miscon- duct • The student has been shortlisted for a process but does not attend/participate without a valid\njustification\n7.Participation and Consent\nStudents wishing to participate in career advancement services for hiring opportunities/pro-\ncesses must submit a signed consent form to CPAC, acknowledging: • Understanding of the one-offer policy • Commitment to participate in shortlisted processes",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 8,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 510,
+      "word_count": 73
+    }
+  },
+  {
+    "text": "to CPAC, acknowledging: • Understanding of the one-offer policy • Commitment to participate in shortlisted processes • Understanding that applying for a role means accepting its JD, job title, CTC (as disclosed in\nthe JD) and location • Agreement to maintain confidentiality regarding employer information • Acceptance of charter terms and conditions\n8.Code of Conduct\na)Student Responsibilities • Respond promptly to communication from CPAC and CGSA • Maintain professional conduct during all employer interactions • Submit required documents within the specified timelines",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 8,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 574,
+      "word_count": 82
+    }
+  },
+  {
+    "text": "professional conduct during all employer interactions • Submit required documents within the specified timelines • Attend scheduled sessions, interviews, and assessments • Maintain confidentiality regarding company information, compensation details, and process\nspecifics • • Submit the compensation declaration described in Section 11(e) before the hiring process\nbegins\nb)Prohibited Activities • • 8Submit verified profile details (verified domains, proof of current CTC, notice period, cur- rent status and career aspirations) before the career progression season begins",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 8,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 573,
+      "word_count": 75
+    }
+  },
+  {
+    "text": "of current CTC, notice period, cur- rent status and career aspirations) before the career progression season begins Students are requested not to update any information related to career progression on social media platforms like Facebook, Instagram, LinkedIn, WhatsApp, Twitter, Snapchat, Blogs, etc., till the time the institute publicly announces it for the outside world. Students are requested not to advance any unvalidated information about any company within the batch or influence other students against applying/sitting (or otherwise) for any company during career progression processes.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 8,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 597,
+      "word_count": 84
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam • Negotiating compensation independently without informing CPAC/CGSA • Withdrawing from a process after profile submission without a valid justification • Misrepresenting credentials or providing false information • Directly contacting company representatives without CPAC/CGSA coordination c)Career Conduct & Participation Guidelines Students are expected to uphold the highest standards of professionalism while engaging with all career advancement activities and opportunities facilitated through the Institute and its des- ignated agency.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 596,
+      "word_count": 74
+    }
+  },
+  {
+    "text": "with all career advancement activities and opportunities facilitated through the Institute and its des- ignated agency. 1.Professional Behaviour: Students are expected to maintain professionalism and respectful behavior during all career-related activities organised by the Institute, CPAC or CGSA. 2.Timely Responses: Students must respond to oﬀicial communications on time and follow all deadlines shared by the Institute, agency or student committee. 3.Oﬀicial Communication: All career-related communication will take place through oﬀicial",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 543,
+      "word_count": 70
+    }
+  },
+  {
+    "text": "agency or student committee. 3.Oﬀicial Communication: All career-related communication will take place through oﬀicial Institute channels such as email, LMS and notified messaging groups. Verbal discussions or informal messages will not be considered oﬀicial communication. 4.Withdrawal from Opportunities: Once a student confirms their interest or participation in an opportunity, they should not withdraw without prior written intimation and approval. If a student withdraws without approval, they may become ineligible for the next three com- panies.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 553,
+      "word_count": 75
+    }
+  },
+  {
+    "text": "and approval. If a student withdraws without approval, they may become ineligible for the next three com- panies. Repeated violations may result in debarment from the career advancement process. 5.Preparation and Sincerity: Students must attend career labs, mentoring sessions, assess- ments, interviews, outreach meetings and Career Progression Talks with proper prepara- tion and sincerity. Deliberately disrupting or negatively affecting any selection process or the Institute’s relationship with an organisation may lead to disciplinary action.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 548,
+      "word_count": 74
+    }
+  },
+  {
+    "text": "affecting any selection process or the Institute’s relationship with an organisation may lead to disciplinary action. 6.Confidentiality: Students must keep all information related to career opportunities confi- dential, including shortlists, salary details, job descriptions, company information and re- cruitment processes. Such information must not be shared on social media or external plat- forms unless oﬀicially announced by the Institute. 7.Mandatory Sessions: Students must attend all sessions declared mandatory by the Insti- tute, CPAC, CGSA or the designated agency.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 577,
+      "word_count": 78
+    }
+  },
+  {
+    "text": "Sessions: Students must attend all sessions declared mandatory by the Insti- tute, CPAC, CGSA or the designated agency. Absence without prior approval may affect eligibility for future opportunities. 8. 9.Reporting Time: Students must report at least 15 minutes before their scheduled interview or assessment. 10.Interview Feedback: After every interview process, students must submit the interview questions and feedback to CPAC within 24 hours. This information will be used for the student knowledge repository.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 514,
+      "word_count": 73
+    }
+  },
+  {
+    "text": "questions and feedback to CPAC within 24 hours. This information will be used for the student knowledge repository. 11.Attendance Records: Attendance will be recorded for all career development sessions, in- terviews, assessments and other career-related activities. 9Offer Acceptance: Students who accept an offer through the Institute’s career process will generally not be eligible to participate in further Institute-supported career progression opportunities, except in special cases approved by the Institute.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 9,
+      "chunk_id": 6,
+      "type": "pdf",
+      "char_count": 515,
+      "word_count": 69
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam\nd)Off-Campus Opportunities • Disclosure of Off-Campus Offers: Students who independently secure and accept an off-\ncampus offer must inform CPAC and CGSA via oﬀicial email within 24 hours of acceptance. • Voluntary Opt-Out: Students accepting an off-campus offer may voluntarily opt out of the\nInstitute-supported career process by informing CPAC via oﬀicial email and submitting the\nprescribed Opt-Out Form. Upon opting out, they will no longer be eligible for further Institute-\nsupported opportunities.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 559,
+      "word_count": 80
+    }
+  },
+  {
+    "text": "Opt-Out Form. Upon opting out, they will no longer be eligible for further Institute- supported opportunities. • Continuation of Institute-Supported Opportunities: Continuation of Institute-Supported\nOpportunities: If a student has an off-campus offer but still chooses to continue in the Institute-\nsupported career process, they must honour any offer accepted through the CPAC/CGSA-\nsupported process, regardless of the CTC offered by the recruiting company.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 460,
+      "word_count": 63
+    }
+  },
+  {
+    "text": "any offer accepted through the CPAC/CGSA- supported process, regardless of the CTC offered by the recruiting company. • Disclosure of Company Participation: If a company from which a student has received an off-\ncampus offer subsequently participates in Institute-supported recruitment, the student must\ninform CPAC within three days of becoming aware of the company’s participation.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 383,
+      "word_count": 55
+    }
+  },
+  {
+    "text": "recruitment, the student must inform CPAC within three days of becoming aware of the company’s participation. • Non-Disclosure: Failure to disclose an existing off-campus offer or concealment of prior en-\ngagement with a company participating in Institute-supported recruitment may result in im-\nmediate removal from that company’s selection process and further disciplinary action. • Off-Campus Recruiter Responsibility: The Institute, CPAC and CGSA shall not be responsi-\nble for disputes arising between students and independent off-campus recruiters.\ne)Resume Discipline •",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 576,
+      "word_count": 79
+    }
+  },
+  {
+    "text": "not be responsi- ble for disputes arising between students and independent off-campus recruiters. e)Resume Discipline • • Each resume shall receive a one-on-one expert review; the student must resubmit within 24\nhours, after which the resume is frozen. • Each student may hold 2 to 3 resume versions: one generic and one or two domain-specific. • All resume versions must name PGPMCI(is it name_PGPMCI).",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 403,
+      "word_count": 64
+    }
+  },
+  {
+    "text": "resume versions: one generic and one or two domain-specific. • All resume versions must name PGPMCI(is it name_PGPMCI). • Any deviation from the prescribed format shall lead to exclusion from the next 3 companies.\n9.Professional Appearance and Dress Code\nStudents must maintain professional dress and grooming standards during employer interac-\ntions and formal career development sessions.Resumes must be submitted by the fixed deadline announced for the career progression\nseason.\n10 • •",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 489,
+      "word_count": 72
+    }
+  },
+  {
+    "text": "development sessions.Resumes must be submitted by the fixed deadline announced for the career progression season. 10 • • •\nStudents must attend all interviews using a laptop; attending an interview through a mobile\nphone is not permitted, except where the interview is conducted telephonically.\nStudents must be in professional attire while speaking with recruiters and throughout their\nparticipation in the selection process, including online interviews.\nStudents must maintain professionalism in their conduct and communication at all stages of\nthe process.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 10,
+      "chunk_id": 6,
+      "type": "pdf",
+      "char_count": 559,
+      "word_count": 80
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam 10.Hiring Process Workflow 1.CGSA identifies a potential employer and shares the opportunity with CPAC 2. 3.Interested students apply through the portal within the 48-hour application window and submit consent and required documents 4.CGSA submits student profiles to the employer 5.Employer reviews and initiates the selection process (assessment, interview, etc.) 6.Students participate in selection activities coordinated by CGSA & CPACCPAC releases the Job Description (JD) to eligible students on the career progression portal",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 11,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 585,
+      "word_count": 79
+    }
+  },
+  {
+    "text": "coordinated by CGSA & CPACCPAC releases the Job Description (JD) to eligible students on the career progression portal 7.Offer decisions communicated through CPAC 8.Students accepting offers complete the necessary formalities 11. a)One Offer at a Time — Dream Role Policy b)Offer Letter Transparency & Confidentiality Students who receive and accept an offer through the CGSA-facilitated process are required to: • • Maintain strict confidentiality regarding salary, compensation structure, and other offer specifics\nvis-à-vis other students.\nc)CTC Range Acknowledgement",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 11,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 570,
+      "word_count": 78
+    }
+  },
+  {
+    "text": "salary, compensation structure, and other offer specifics vis-à-vis other students. c)CTC Range Acknowledgement • Where an organisation indicates compensation as a range (for example, “ ₹X–₹Y lakh”), the\nJD shall state, to the extent provided by the employer, whether the range represents annual\nfixed compensation, total CTC or another compensation measure. The fixed and variable com-\nponents and any joining or other one-time payments shall be identified separately wherever\nthe information is available.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 11,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 507,
+      "word_count": 73
+    }
+  },
+  {
+    "text": "ponents and any joining or other one-time payments shall be identified separately wherever the information is available. • A student’s application shall acknowledge receipt of the compensation information disclosed in the JD for the purpose of participating in the selection process. It shall not, by itself, consti- tute acceptance of an employment offer or agreement to accept an amount that has not beenOnce a student accepts an offer through the CPAC-facilitated career progression process, they shall exit the career progression process. However, the student may be allowed one Dream",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 11,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 588,
+      "word_count": 89
+    }
+  },
+  {
+    "text": "progression process, they shall exit the career progression process. However, the student may be allowed one Dream Company attempt, provided the prospective role offers a CTC of at least 1.5 times the CTC of the accepted offer, and subject to CPAC approval and recruiter eligibility criteria. Upon secur- ing such an offer, the student must mandatorily accept the Dream Company offer and exit the career progression process. Where the prospective role states its compensation as a range, eligi- bility shall be determined as set out in Section 11(c).",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 11,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 550,
+      "word_count": 88
+    }
+  },
+  {
+    "text": "the prospective role states its compensation as a range, eligi- bility shall be determined as set out in Section 11(c). Share a copy of the offer letter with CPAC to maintain accurate career progression records and process integrity. Breach of confidentiality norms may result in disqualification from future career progression support activities.Career Progression Ethics & Fairness Norms 11",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 11,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 392,
+      "word_count": 58
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam\ndisclosed. If the final written offer is materially different from the compensation structure or\nrange disclosed in the JD, the difference shall be brought to the student’s attention before the\nstudent is asked to make an acceptance decision. • • If a job role specifies compensation as a CTC range ( ₹X–₹Y), eligibility under the one-offer- at-a-time / dream role policy shall be determined using the average of the lower and upper bounds of the stated range.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 514,
+      "word_count": 84
+    }
+  },
+  {
+    "text": "at-a-time / dream role policy shall be determined using the average of the lower and upper bounds of the stated range. A role shall qualify as a dream opportunity only if this average isIf an experienced student’s final offer is below the minimum acceptable increase of 30%, the student may accept or decline the offer after reviewing its complete written terms. Declining such an offer shall not count towards the rejection limit. If the student voluntarily accepts the written offer, the applicable one-offer-at-a-time policy shall apply.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 540,
+      "word_count": 86
+    }
+  },
+  {
+    "text": "limit. If the student voluntarily accepts the written offer, the applicable one-offer-at-a-time policy shall apply. greater than or equal to 1.5 times the CTC of the student’s currently secured offer, both being measured on the same compensation basis. For example, if the secured offer is ₹8 lakh, the required level is ₹12 lakh; a JD with a range of ₹10–15 lakh has an average of ₹12.5 lakh and therefore qualifies. d)Compensation Disclosure and Basis of Comparison Before a Job Description (JD) is opened for applications, the compensation information provided",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 563,
+      "word_count": 89
+    }
+  },
+  {
+    "text": "and Basis of Comparison Before a Job Description (JD) is opened for applications, the compensation information provided by the recruiting organisation shall be communicated to students as clearly and completely as reasonably available. The compensation summary shall separately identify: • Annual fixed cash compensation; • Target variable or performance-linked compensation, including whether it is guaranteed, dis-\ncretionary or conditional and any stated payout criteria; • Joining or sign-on bonus and retention bonus, each identified as a one-time or conditional\npayment;",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 576,
+      "word_count": 80
+    }
+  },
+  {
+    "text": "payout criteria; • Joining or sign-on bonus and retention bonus, each identified as a one-time or conditional payment; • Equity-linked compensation such as ESOPs or RSUs, including vesting or valuation details\nwhere provided; and • Other material allowances, benefits or non-cash components, identified separately. Fixed CTC means annual fixed cash compensation only, being the guaranteed gross cash salary payable per year. It excludes variable or performance-linked pay, joining or sign-on bonus, re- tention bonus, equity-linked awards, reimbursements and non-cash benefits. For calculating the",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 597,
+      "word_count": 83
+    }
+  },
+  {
+    "text": "or sign-on bonus, re- tention bonus, equity-linked awards, reimbursements and non-cash benefits. For calculating the percentage increase and determining whether the compensation-related rejection-count exemp- tion in Section 5(c), Step 6 applies, the comparison shall be based on Fixed CTC only, for both the student’s current compensation and the offered compensation. Variable pay and one-time or non-cash components shall be disclosed separately and shall not be represented as guaranteed fixed salary. Where any component is not disclosed by the employer, it shall be expressly marked",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 5,
+      "type": "pdf",
+      "char_count": 588,
+      "word_count": 84
+    }
+  },
+  {
+    "text": "as guaranteed fixed salary. Where any component is not disclosed by the employer, it shall be expressly marked “not disclosed” or “not specified”; it shall not be assumed. The recruiting organisation shall determine the compensation budget, salary range, compensa- tion structure and final employment offer for the role. Any percentage increase arising from an offer is determined by the compensation actually offered by the recruiting organisation in com- parison with the student’s current Fixed CTC. The minimum acceptable increase of 30% does",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 6,
+      "type": "pdf",
+      "char_count": 546,
+      "word_count": 82
+    }
+  },
+  {
+    "text": "organisation in com- parison with the student’s current Fixed CTC. The minimum acceptable increase of 30% does not require the recruiting organisation to provide that increase and does not set a common or mandatory hike for employers. 12",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 12,
+      "chunk_id": 7,
+      "type": "pdf",
+      "char_count": 237,
+      "word_count": 38
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam\ne)Student Compensation Declaration\nBefore the hiring process begins, each participating student shall be provided an opportunity to\nsubmit the following information confidentially: • Current annual fixed cash compensation (Fixed CTC), supported by proof of current CTC; • Current variable compensation and other components, separately identified where known;\nand",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 13,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 416,
+      "word_count": 55
+    }
+  },
+  {
+    "text": "•\nWhere the recruiting organisation or CGSA so requires, the student shall disclose current totalNote: no minimum increase needs to be declared; the minimum acceptable increase of 30%\napplies only to experienced students, not to freshers.\nThis declaration shall be used only for the purposes communicated to students, including as-\nsessing role suitability and applying the rejection-count exemption. It shall not be treated as a\ndirection to employers or as a guarantee of any salary outcome.\n12.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 13,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 497,
+      "word_count": 77
+    }
+  },
+  {
+    "text": "exemption. It shall not be treated as a direction to employers or as a guarantee of any salary outcome. 12. • Process Fee (Group): The student shall bear a proportionate share of the group-level process\nfee charged by the CGSA (Once the Contingency plan comes to effect affect fees would be\nmentioned accordingly). • This arrangement ensures that all students continue to receive support while maintaining a fair and sustainable cost-sharing model when the primary facilitation pathway has been exhausted.compensation (fixed, variable and other components) in full and truthfully for the process in",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 13,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 598,
+      "word_count": 93
+    }
+  },
+  {
+    "text": "pathway has been exhausted.compensation (fixed, variable and other components) in full and truthfully for the process in which the student is participating. The minimum acceptable increase of 30% is fixed before the hiring season begins and shall not be changed for individual job roles. IIMV recognises that some students may not secure career progression through the structured CGSA-facilitated process. Such students retain the right to participate in continued career pro- gression support under the following cost-sharing norms:",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 13,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 533,
+      "word_count": 77
+    }
+  },
+  {
+    "text": "retain the right to participate in continued career pro- gression support under the following cost-sharing norms: Selection Fee (Individual): Upon successful career progression, the student shall addition- ally bear the individual selection fee levied by the CGSA (Once the Contingency plan comes to effect affect fees would be mentioned accordingly).Contingency — Students Without Career Progression 13",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 13,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 403,
+      "word_count": 56
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam 13.Roles & Responsibilities at a Glance Stakeholder Key Responsibilities Defined Boundaries IIMV / Programme OﬀiceAppoint and fund CGSA; oversee charter compliance; approve programme curriculum; maintain academic integrity of the career course. CGSA Deliver Career Readiness Labs (M1); Advanced Career Readiness Lab (M2); generate JDs; conduct recruitment processes; guide individual students. CPAC (PPoC / SPoC) Students Register interest honestly; honour commitment to applied processes; share offer letters with CPAC; comply with",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 14,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 586,
+      "word_count": 77
+    }
+  },
+  {
+    "text": "Students Register interest honestly; honour commitment to applied processes; share offer letters with CPAC; comply with dream-role norms; maintain salary confidentiality.Cannot withdraw from registered processes; cannot sit for lower-value roles post-acceptance (unless CTC ratio met). 14.Grievance Redressal Students may raise concerns or grievances regarding the career advancement process through: • Primary escalation: CPAC PPoC/SPoC • Secondary escalation: Administrative Oﬀicer, Academic Programs and Management, PGPMCI • Final authority: Chairperson, PGPMCI",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 14,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 564,
+      "word_count": 69
+    }
+  },
+  {
+    "text": "escalation: Administrative Oﬀicer, Academic Programs and Management, PGPMCI • Final authority: Chairperson, PGPMCI All grievances must be submitted in writing. The Institute reserves the right to make final deci- sions on any matters arising from the career advancement services. 15.Disclaimer 14Does not guarantee career progression of any kind, just a career progression support. Acts only as a facilitator; ca- reer progression outcomes de- pend on student performance and market conditions. Vet JDs; communicate with CGSA via PPoC; release ap- proved JDs on the career pro-",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 14,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 577,
+      "word_count": 85
+    }
+  },
+  {
+    "text": "performance and market conditions. Vet JDs; communicate with CGSA via PPoC; release ap- proved JDs on the career pro- gression portal; collect offer let- ters; maintain records; facilitate CPAC succession.No authority to unilaterally negotiate job offers or unilat- erally approve/reject career progression offers. This Charter does not constitute a contract of employment between IIMV, CGSA, and any stu- dent. The career support measures described herein are enablers and capacity-builders. Career progression outcomes depend on individual performance, market conditions, and the hiring re-",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 14,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 592,
+      "word_count": 82
+    }
+  },
+  {
+    "text": "capacity-builders. Career progression outcomes depend on individual performance, market conditions, and the hiring re- quirements of prospective employers. IIMV, CPAC, and the CGSA collectively assume no lia- bility for career progression outcomes.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 14,
+      "chunk_id": 4,
+      "type": "pdf",
+      "char_count": 248,
+      "word_count": 32
+    }
+  },
+  {
+    "text": "Career Guidance and Support Charter IIM Visakhapatnam 16.Declaration by CPAC Representatives We commit to performing our responsibilities with integrity, fairness, and professionalism, en- suring that all decisions and actions are free from partiality or bias. Every effort will be made to support the career progression of all students while maintaining transparency and accountabil- ity. This Charter shall be signed and dated by the Programme Chair and the Administrative Oﬀi- cer, PGPMCI, before it is circulated for acknowledgement by the CPAC representatives and for student consent.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 15,
+      "chunk_id": 0,
+      "type": "pdf",
+      "char_count": 589,
+      "word_count": 85
+    }
+  },
+  {
+    "text": "Oﬀi- cer, PGPMCI, before it is circulated for acknowledgement by the CPAC representatives and for student consent. Students shall sign the Consent Form only against the final signed version. Authorized by: Prof. M Shameem Jawed Programme Chair, PGPMCI Signature: Date:Acknowledged by: Name: Vijay Choudhary Primary Point of Contact (PPOC) CP AC, PGPMCI Batch 2 Signature: Date: Mr. Ashutosh Bramha Administrative Oﬀicer, PGPMCI Signature: Date:Name: Aditya Sinha Secondary Point of Contact (SPOC) CP AC, PGPMCI Batch 2 Signature: Date: 15 07.12.2026 07.12.2026Sd/- Sd/-07.12.2026",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 15,
+      "chunk_id": 1,
+      "type": "pdf",
+      "char_count": 579,
+      "word_count": 82
+    }
+  },
+  {
+    "text": "Secondary Point of Contact (SPOC) CP AC, PGPMCI Batch 2 Signature: Date: 15 07.12.2026 07.12.2026Sd/- Sd/-07.12.2026 07.12.2026We, the Primary Point of Contact (PPOC) and Secondary Point of Contact (SPOC) representing the Career Progression Assistance Committee (CPAC) for the PGPMCI batch, affirm that all ca- reer progression coordination activities will be conducted in strict adherence to the rules and guidelines outlined in this Charter. All official communications related to career progression activities will be conducted only",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 15,
+      "chunk_id": 2,
+      "type": "pdf",
+      "char_count": 535,
+      "word_count": 75
+    }
+  },
+  {
+    "text": "outlined in this Charter. All official communications related to career progression activities will be conducted only through the designated official email accounts of the PPOC and SPOC, ensuring proper docu- mentation and transparent information sharing with the entire batch.",
+    "metadata": {
+      "source": "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf",
+      "page": 15,
+      "chunk_id": 3,
+      "type": "pdf",
+      "char_count": 277,
+      "word_count": 39
     }
   }
 ]

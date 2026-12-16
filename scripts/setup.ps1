@@ -17,6 +17,6 @@ python -m pip install --upgrade pip
 
 # Install dependencies
 Write-Host "Installing dependencies..."
-python -m pip install -r requirements.txt
+python -m pip install -r requirements-local.txt
 
 Write-Host "Setup complete! Run 'streamlit run app/streamlit_app.py' to start the application."

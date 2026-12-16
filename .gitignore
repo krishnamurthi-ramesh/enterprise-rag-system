@@ -43,3 +43,8 @@ logs/
 # Local development
 .env.local
 .env.*.local
+
+# Gravitas session artifacts
+.gravitas/
+.agents/
+.pytest_cache/

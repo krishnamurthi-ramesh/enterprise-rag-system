@@ -1,4 +1,4 @@
-# Configuration for the RAG system
+# Configuration for the Enterprise RAG System
 paths:
   raw_documents_dir: "data/raw_documents"
   evaluation_dir: "data/evaluation"
@@ -7,22 +7,37 @@ paths:
   faiss_metadata_path: "data/vector_store/metadata.json"
 
 chunking:
-  chunk_size: 500
-  chunk_overlap: 100
+  chunk_size: 600
+  chunk_overlap: 120
 
 retrieval:
   top_k: 5
-  score_threshold: null  # optional threshold for filtering
+  search_mode: "hybrid"  # "hybrid", "dense", or "lexical"
+  dense_weight: 0.65
+  lexical_weight: 0.35
+  rrf_k: 60
+  candidate_multiplier: 3
+  score_threshold: null  # optional minimum relevance threshold (0.0 - 1.0)
+  rerank_mmr: true
+  mmr_lambda: 0.75
 
 embeddings:
   model_name: "sentence-transformers/all-MiniLM-L6-v2"
+  local_files_only: true
 
 llm:
-  provider: "ollama"
-  model: "llama2"
+  provider: "gemini"  # "gemini", "extractive" (zero-key local), "ollama", "openai", or "openai_compatible"
+  model: "gemini-3.5-flash-lite"
+  base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+  api_key_env: "GEMINI_API_KEY"
   temperature: 0.2
-  max_tokens: 512
+  max_tokens: 768
+
+api:
+  host: "127.0.0.1"
+  port: 8000
 
 ui:
-  default_question: "What does this document say about the main topic?"
+  default_question: "Which programme and institute does the Career Guidance and Support Charter apply to?"
   show_chunk_preview: true
+  max_upload_mb: 25

@@ -1,12 +1,23 @@
 [
   {
-    "question": "What role is described in the Grazitti Interactive job description?",
-    "relevant_sources": ["Grazitti Interactive - Job Description_ Junior Data Scientist – AI.pdf"],
-    "ground_truth": "Junior Data Scientist – AI role at Grazitti Interactive"
+    "question": "Which programme and institute does the Career Guidance and Support Charter apply to?",
+    "relevant_sources": [
+      "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf"
+    ],
+    "ground_truth": "It applies to the Post Graduate Programme in Management for Centrally Funded Technical Institutions / INIs (PGPMCI) at the Indian Institute of Management Visakhapatnam."
   },
   {
-    "question": "What is the total Term 3 fee mentioned in the IIMV document?",
-    "relevant_sources": ["IIMV Term 3 fees_30 Oct 2025.pdf"],
-    "ground_truth": "The total fee amount listed for Term 3"
+    "question": "How does CPAC succession and continuity work in the charter?",
+    "relevant_sources": [
+      "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf"
+    ],
+    "ground_truth": "The outgoing CPAC selects the incoming batch's CPAC from willing volunteers of the new batch, giving priority to students who actively volunteer to serve on CPAC."
+  },
+  {
+    "question": "What actions are considered policy violations regarding compensation negotiation, withdrawal, or misrepresentation?",
+    "relevant_sources": [
+      "IIM_Vizag_PGPMCI_Charter_2025-2027.pdf"
+    ],
+    "ground_truth": "Violations include negotiating compensation independently without informing CPAC/CGSA, withdrawing from a process after profile submission without valid justification, misrepresenting credentials or providing false information, and directly contacting company representatives without approval."
   }
 ]
