@@ -94,7 +94,7 @@ def _extractive_synthesize(
         try:
             q_vec = vector_store.encode_texts([query])[0]
             s_vecs = vector_store.encode_texts([c[0] for c in candidates])
-            sem_sims = [float(max(0.0, s)) for s in (s_vecs @ q_vec)]
+            sem_sims = [float(max(0.0, sum(a * b for a, b in zip(sv, q_vec)))) for sv in s_vecs]
         except Exception:
             pass
 
